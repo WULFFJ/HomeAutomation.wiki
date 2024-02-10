@@ -13,10 +13,14 @@ key to access SSH reliably and more securely.
     ".pub" on to the end of the file name.
 6. Save Client Key - Save this and name it what you like
 
+<img width="453" alt="puttykeygenedit" src="https://github.com/WULFFJ/HomeAutomation/assets/78693214/93d877e9-6927-4912-8cc8-31a019ffcfaf">
+
+
 # Adding the key to Advance SSH & Terminal:
 
 1. Replace the key that is currently put in the configuration.
-2. Place the key from PuttyGen into the Authorized Key field.
+2. Place the key from PuttyGen into the Authorized Key field
+  (the .pub file) added from #5 previous step).
 
 <img width="490" alt="image" src="https://github.com/WULFFJ/HomeAutomation/assets/78693214/917f4d81-506f-4ad4-9d9b-78f461ff4f53">
 
@@ -33,6 +37,7 @@ key to access SSH reliably and more securely.
 6. Enter your username that you setup in the Advance SSH & Terminal (Home Assistant)
     Do not use your regular Linux or other SSL username.
 
+<img width="490" alt="Screenshot 2024-02-10 104403" src="https://github.com/WULFFJ/HomeAutomation/assets/78693214/84b54752-ace1-45ff-9e89-52a16f7bf7ad">
 
 
 
