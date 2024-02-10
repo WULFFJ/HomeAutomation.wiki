@@ -19,8 +19,9 @@
 #Step 3 Putty Login
 
 1. In Putty client enter your ip and port
-2. In Connection > Data add your username from the Home Assistant 
-    configuration for the Advanced SSH & Terminal Add-On
+2. In Connection > Data add your username 
+    (make sure you enter in lower case) from the 
+    Home Assistant configuration for the Advanced SSH & Terminal Add-On
 3. In Connection > SSH > Auth > Credentials click browse next
     to Private Key file for authentication and select your 
     private key you generated earlier.
